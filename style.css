@@ -1,0 +1,60 @@
+/* General layout */
+body {
+    background-color: #003366; /* Dark Blue */
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+/* Form styling */
+input, select, textarea {
+    padding: 8px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 5px;
+    width: 300px;
+    background-color: #e6f0ff;
+    color: #000;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Submit button */
+input[type="submit"] {
+    background-color: #0055cc;
+    color: white;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #003d99;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #004080;
+}
+
+table, th, td {
+    border: 1px solid white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    color: white;
+}
+
+/* N*
